@@ -1,6 +1,8 @@
 # WebLoginPEFields
 **All the data of your users, right where you need it.** WebLoginPEFields adds a tab to the web user page of Evolution CMS 1.4.x, with the custom fields that your users fill in with WebLoginPE.
 
+**more info and instructions:** https://www.tattoocms.it/extras/plugins/webloginpefields.html
+
 ## Features
 - **See every custom field** of WebLoginPE (`&customFields`) in the manager, without opening the database.
 - **Edit them** and save them together with the user.

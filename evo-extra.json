@@ -1,0 +1,9 @@
+{
+  "name": "WebLoginPEFields",
+  "type": "plugin",
+  "name_in_evo": "WebLoginPEFields",
+  "category": "For users",
+  "description": "Shows and edits the WebLoginPE custom fields in a new tab of the web user page.",
+  "author": "Nicola1971",
+  "image": "assets/plugins/webloginpefields/thumb.webp"
+}
